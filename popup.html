@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>即译</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="languages.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="heading">
+      <img src="icon.png" width="34" height="34" alt="">
+      <h1>即译</h1>
+    </header>
+    <div class="page-options">
+      <div class="section-actions">
+        <label for="page-target">网页译为</label>
+        <select id="page-target"></select>
+      </div>
+      <button id="page-translation" type="button" disabled>整页翻译</button>
+    </div>
+    <p id="page-status" role="status"></p>
+
+    <div class="source">
+      <div class="section-heading">
+        <label for="source">原文</label>
+        <div class="section-actions">
+          <select id="source-language" aria-label="原文语言">
+            <option value="auto">自动识别</option>
+          </select>
+          <button id="clear" type="button">清空</button>
+        </div>
+      </div>
+      <textarea id="source" maxlength="5000" placeholder="输入或粘贴文字" spellcheck="false" autofocus></textarea>
+    </div>
+
+    <section class="translation" aria-labelledby="translation-heading">
+      <div class="section-heading">
+        <h2 id="translation-heading">译文</h2>
+        <div class="section-actions">
+          <select id="target-language" aria-label="译文语言">
+            <option value="auto">自动互译</option>
+          </select>
+          <button id="copy" type="button" disabled>复制</button>
+        </div>
+      </div>
+      <output id="result" for="source" aria-live="polite"></output>
+      <p id="placeholder">译文会显示在这里</p>
+    </section>
+
+    <footer>
+      <p id="status" role="status"></p>
+      <button id="retry" type="button" hidden>重试</button>
+    </footer>
+  </main>
+</body>
+</html>

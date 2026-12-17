@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "即译",
+  "version": "1.2.1",
+  "description": "使用 Chrome 本机模型翻译文本和网页，支持多语言和逐句对照。",
+  "minimum_chrome_version": "138",
+  "permissions": ["activeTab", "scripting"],
+  "icons": {
+    "128": "icon.png"
+  },
+  "action": {
+    "default_title": "即译",
+    "default_icon": "icon.png",
+    "default_popup": "popup.html"
+  }
+}
